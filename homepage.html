@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Modern Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 50px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    header h2 {
+      color: #4e73df;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+    }
+
+    nav a:hover {
+      color: #4e73df;
+    }
+
+    #hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to right, #4e73df, #1cc88a);
+      color: white;
+    }
+
+    #hero h1 {
+      font-size: 45px;
+      margin-bottom: 15px;
+    }
+
+    #hero p {
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 10px 25px;
+      background: white;
+      color: #4e73df;
+      text-decoration: none;
+      border-radius: 25px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #333;
+      color: white;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      padding: 50px;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      width: 250px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: white;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      #hero h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>CodeSpark</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section id="hero">
+  <h1>We Build Smart Digital Solutions</h1>
+  <p>Modern websites for modern businesses</p>
+  <a href="#" class="btn">Get Started</a>
+</section>
+
+<section class="features">
+  <div class="card">
+    <h3>🚀 Fast Performance</h3>
+    <p>Optimized and high speed websites.</p>
+  </div>
+
+  <div class="card">
+    <h3>🔒 Secure Systems</h3>
+    <p>Security-first web applications.</p>
+  </div>
+
+  <div class="card">
+    <h3>📱 Mobile Friendly</h3>
+    <p>Fully responsive design for all devices.</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 CodeSpark | All Rights Reserved
+</footer>
+
+</body>
+</html>
